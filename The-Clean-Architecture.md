@@ -20,5 +20,7 @@ Use cases are a type of business rules that make the business money by constrain
 When represented in code a use case is an object with functions that implement application specific business rules, it will also have data elements that include the input and output data and references to appropriate Entities with which it interacts.
 
 ## Interface Adapters
+These are set of adapters that convert data from a format most convenient for the use case and entities to the format most convenient most convenient to some external agency such as the database or the web. 
 
 ## Framework & Drivers
+Frameworks and drivers helps us develop faster and more often than not are 3rd party. We don't want to marry our systems to them, least they change the terms and conditions like what React did at some point. We want to make them a non-issue and that's why we place them in the outer most layer, where they can do little harm.
