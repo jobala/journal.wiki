@@ -15,7 +15,9 @@ To calculate the loan, we need the interest rate, loan balance and payment sched
 The critical business rules and critical business data are so tightly coupled that it would be absurd for them not to be a single object. This object is the **Entity**.
 
 ## Use Cases
+Use cases are a type of business rules that make the business money by constraining how the automated system operates. For example, requiring that a user is authenticated before they make a loan application. Refer to [this](https://github.com/jobala/journaly/issues/2) to see the format of a use case.
 
+When represented in code a use case is an object with functions that implement application specific business rules, it will also have data elements that include the input and output data and references to appropriate Entities with which it interacts.
 
 ## Interface Adapters
 
